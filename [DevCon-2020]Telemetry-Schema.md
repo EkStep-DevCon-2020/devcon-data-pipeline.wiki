@@ -94,6 +94,7 @@ Sample:
 ```javascript
 {
     "duration": Int, // TimeSpent to answer in seconds
+    "maxScore": Int, // Max score for the assessment
     "score": Int 
 }
 ```
@@ -113,6 +114,7 @@ Sample:
     "contentName": "Assessment1",
     "edata": {
         "duration": 110,
+        "maxScore": 10,
         "score": 5
     }
 }
@@ -138,7 +140,9 @@ Sample:
 **DC_EARN**
 ```javascript
 {
-    "points": Int  // points earned
+    "type": String, // "Visitor" if given to visitor or "Stall" if given to stall from visitors 
+    "points": Int,  // points earned
+    "badges": List // list of badges earned
 }
 ```
 Sample:
@@ -152,7 +156,9 @@ Sample:
     "stallId": "STA3",
     "ideaId": "IDE1",
     "edata": {
-        "points": "5"
+        "type": "Visitor",
+        "points": "5",
+        "badges": ["badge1", "badge2"]
     }
 }
 ```
