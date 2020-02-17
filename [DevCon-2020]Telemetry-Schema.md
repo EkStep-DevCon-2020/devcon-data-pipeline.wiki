@@ -7,6 +7,8 @@
     "ets": Long,
     "did": String,
     "profileId": String, // Visitor Id
+    "teacherId": String, // Optional, Teacher profile Id
+    "studentId": String, // Optional, Student profile Id
     "stallId": String, //Stall unique id
     "ideaId": String, //Idea unique id
     "sid": String, // Unique id for each game session (Present only for quiz)
@@ -77,6 +79,7 @@ Sample:
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
     "profileId": "visitor-1",
+    "studentId": "student-1",
     "stallId": "STA2",
     "ideaId": "IDE1",
     "contentId": "do_53487589875983478",
@@ -153,6 +156,7 @@ Sample:
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
     "profileId": "visitor-1",
+    "studentId": "student-1",
     "stallId": "STA3",
     "ideaId": "IDE1",
     "edata": {
