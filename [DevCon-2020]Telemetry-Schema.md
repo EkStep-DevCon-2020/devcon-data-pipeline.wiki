@@ -121,7 +121,8 @@ Sample:
 {
     "duration": Int, // TimeSpent to answer in seconds
     "maxScore": Int, // Max score for the assessment
-    "score": Int 
+    "score": Int,
+    "accuracy": Long // Accuracy for RQI(Games)
 }
 ```
 Sample:
