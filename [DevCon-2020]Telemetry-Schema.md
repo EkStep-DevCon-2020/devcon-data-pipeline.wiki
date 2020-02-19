@@ -22,10 +22,12 @@
 ### Types of events:
 - **DC_REGISTER**
 - **DC_VISIT**
+- **DC_ATTENDANCE**
 - **DC_ENGAGEMENT**
 - **DC_ASSESS**
 - **DC_EXIT**
 - **DC_EARN**
+- **DC_PROCTOR**
 
 ### EDATA
 
@@ -58,6 +60,27 @@ Sample:
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
     "profileId": "visitor-1",
+    "stallId": "STA2",
+    "ideaId": "IDE1",
+    "edata": {
+    }
+}
+```
+
+**DC_ATTENDANCE**
+```javascript
+{}
+```
+Sample:
+```javascript
+{
+    "eid": "DC_ATTENDANCE",
+    "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "sid": "Session20",
+    "profileId": "visitor-1",
+    "studentId": "student-1",
     "stallId": "STA2",
     "ideaId": "IDE1",
     "edata": {
@@ -135,6 +158,8 @@ Sample:
     "ets": 1547613077259,
     "did": "8ceeb01fd99a6c2723d67aaa649190ba",
     "profileId": "visitor-1",
+    "stallId": "STA3",
+    "ideaId": "IDE1",
     "edata": {
     }
 }
@@ -163,6 +188,32 @@ Sample:
         "type": "Visitor",
         "points": "5",
         "badges": ["badge1", "badge2"]
+    }
+}
+```
+
+**DC_PROCTOR**
+```javascript
+{
+    "attention_percentage": String,
+    "anon_profile_ids": List, 
+    "total_frames_captured": Int 
+}
+```
+Sample:
+```javascript
+{
+    "eid": "DC_PROCTOR",
+    "mid": "gsyhbvtfd99a6c2723d67aaa649190ba",
+    "ets": 1547613077259,
+    "did": "8ceeb01fd99a6c2723d67aaa649190ba",
+    "profileId": "visitor-1",
+    "stallId": "STA3",
+    "ideaId": "IDE1",
+    "edata": {
+        "attention_percentage": "90%",
+        "anon_profile_ids": ["visitor-1", "visitor-2"],
+        "total_frames_captured": 10
     }
 }
 ```
